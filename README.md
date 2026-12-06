@@ -1,8 +1,8 @@
 # One Cup (Allegedly)
 
 ![Competition](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143.svg)
-![Rank](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/rizalarkana77/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/rank.svg)
-![Reward](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/rizalarkana77/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/reward.svg)
+[![Rank](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/rizalarkana77/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/rank.svg)](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143)
+[![Reward](https://make.fun/badge/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/rizalarkana77/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143/reward.svg)](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143)
 
 One line in the voice of a rice cooker for [What Your Rice Cooker Has Been Waiting to Say](https://make.fun/bounty/u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143) on make.fun — a single line, up to 140 characters, judged head to head on whether it truly sounds like that machine and whether it lands a real laugh.
 
